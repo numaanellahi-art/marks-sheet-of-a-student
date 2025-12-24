@@ -1,0 +1,14 @@
+#creating marks sheet of student using if , else & elif
+
+marks=int(input(enter your marks)
+if(marks>=80):
+  print("student got grade a")
+elif(marks<=70):
+  print("stodent got grade b")
+if(marks>=60)
+  print("student got grade c")
+elif(marks<=50):
+  print(student got grade d")
+else:
+  print("fail")
+
